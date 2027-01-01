@@ -1,0 +1,43 @@
+{
+  "version": "4.36.0",
+  "upstream": [
+    "CFT.NumberTheory.ClassFieldTheory.ClassFormations.ReciprocityLayerData",
+    "CFT.NumberTheory.ClassFieldTheory.ClassFormations.RelativeTateNakayama",
+    "CFT.RepresentationTheory.Homological.TateCohomology.Nakayama.TensorSes"
+  ],
+  "prerequisites": [],
+  "upstreamOptions": [
+    "-DrelaxedAutoImplicit=false",
+    "-DmaxSynthPendingDepth=3",
+    "-Dpp.unicode.fun=true"
+  ],
+  "options": [
+    "-DmaxSynthPendingDepth=3"
+  ],
+  "files": [
+    "CftBridge.lean",
+    "WeilPairing.lean",
+    "Parameter.lean",
+    "Formula.lean",
+    "Evaluation.lean",
+    "Spanning.lean",
+    "Onto.lean",
+    "Universal.lean",
+    "Schreier.lean",
+    "H1Pairing.lean",
+    "H1Transfer.lean",
+    "ClassTransfer.lean",
+    "TransferVerify.lean",
+    "ChangeSection.lean",
+    "Compare.lean",
+    "Restriction.lean",
+    "FromExtension.lean"
+  ],
+  "reports": {
+    "TransferVerify.lean": "axioms.txt",
+    "ChangeSection.lean": "ChangeSection-axioms.txt",
+    "Compare.lean": "Compare-axioms.txt",
+    "Restriction.lean": "Restriction-axioms.txt",
+    "FromExtension.lean": "FromExtension-axioms.txt"
+  }
+}

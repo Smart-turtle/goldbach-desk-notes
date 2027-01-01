@@ -2,6 +2,10 @@
 
 [研究台题面](https://www.goldbach.tech/problems/langlands-bridges/?lang=zh&lemma=L-langlands-bridges-v4-torus-global-weil-reciprocity) · [九页 PDF](TorusReciprocity.pdf) · [题面与证明对照](题面.md) · [笔记目录](../README.md)
 
+**部分 Lean 形式化**　[三个工程和核验表](formalization/README.md) · [12 页转移讲义](formalization/output/pdf/Torus-transfer.pdf) · [转移短证](formalization/转移短证.md) · [原题的剩余条件](formalization/几何提升.md)
+
+已证明几何提升的存在性、类模扩张上的代数转移同构、给定相容扩张映射时的特征限制公式，以及另一套函数域模型下的分裂情形。一般环面的连续性与逐处取值仍未接回研究台题面。
+
 **结论概览**　从一个对偶环面取值的魏尔余循环出发，在环面的阿代尔点模有理点上构造一个复特征。它在所有共同非分歧处的整点上同时平凡，并且对每个这样的处、每个不变余特征、每个素元和每个几何 Frobenius 提升给出指定的取值。第 3 节列明采用的经典定理，式 (7) 给出构造。
 
 本文是独立整理的纸笔证明，尚未完成 Lean 形式化或独立同行评审。2027 年 1 月 1 日查阅时，研究台题目标为开放。欢迎检验第 4 节的范数同构，以及第 7、8 节的局部与整体相容性。

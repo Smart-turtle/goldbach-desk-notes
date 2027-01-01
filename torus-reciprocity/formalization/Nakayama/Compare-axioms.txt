@@ -1,0 +1,7 @@
+'TorusCFT.conjugate_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.comparison_isSection' depends on axioms: [propext, Quot.sound]
+'TorusCFT.comparison_term_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.inductionMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.comparison_term_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.comparison_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.transfer_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

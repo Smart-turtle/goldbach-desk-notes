@@ -1,0 +1,4 @@
+'TorusCFT.pairing_on_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.restricted_crossed' depends on axioms: [propext, Quot.sound]
+'TorusCFT.induction_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.pairing_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]

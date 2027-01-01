@@ -1,8 +1,8 @@
 # 研究台数学笔记
 
-[下载首版合集（ZIP）](https://github.com/Smart-turtle/goldbach-desk-notes/archive/refs/tags/v1.0.0.zip) · [环面互反律（九页 PDF）](torus-reciprocity/TorusReciprocity.pdf) · [Lean 源码](pair-compression/lean/PairCompression.lean) · [文件校验值](SHA256SUMS)
+[下载首版合集（ZIP）](https://github.com/Smart-turtle/goldbach-desk-notes/archive/refs/tags/v1.0.0.zip) · [环面互反律（九页 PDF）](torus-reciprocity/TorusReciprocity.pdf) · [双点压缩 Lean](pair-compression/lean/PairCompression.lean) · [环面互反律部分形式化](torus-reciprocity/formalization/README.md) · [文件校验值](SHA256SUMS)
 
-这里收录 Smart-turtle 与 OpenAI Codex 围绕 [Goldbach 研究台](https://www.goldbach.tech/) 的四道题整理的成果。三篇是纸笔证明，一篇包含六条经 Lean 核验的结论和两项有限枚举。这些工作来自朗兰兹纲领与样本压缩两个分台，强哥德巴赫猜想仍未解决。
+这里收录 Smart-turtle 与 OpenAI Codex 围绕 [Goldbach 研究台](https://www.goldbach.tech/) 的四道题整理的成果。三篇提供纸笔证明，其中环面互反律另附部分 Lean 形式化。双点压缩包含六条经 Lean 核验的结论和两项有限枚举。这些工作来自朗兰兹纲领与样本压缩两个分台，强哥德巴赫猜想仍未解决。
 
 ## 从哪里开始读
 
@@ -38,6 +38,6 @@ lake env lean --trust=0 -DautoImplicit=false -DrelaxedAutoImplicit=false PairCom
 | [PW3b-8](https://www.goldbach.tech/problems/sample-compression/?lang=zh&lemma=L-sample-compression-one-exception-pairs) | 特例、充分条件与构造反例。未获整题验收。 |
 | [几何魏尔群](https://www.goldbach.tech/problems/langlands-bridges/?lang=zh&lemma=L-langlands-bridges-v4-geometric-weil-degree-graph) | 独立纸笔稿。站内已通过的 Lean 证明属于其他贡献者。 |
 | [等变闭嵌入](https://www.goldbach.tech/problems/langlands-bridges/?lang=zh&lemma=L-langlands-bridges-v4-equivariant-closed-orbit-realization) | 独立纸笔稿。站内已通过的 Lean 证明属于其他贡献者。 |
-| [环面互反律](https://www.goldbach.tech/problems/langlands-bridges/?lang=zh&lemma=L-langlands-bridges-v4-torus-global-weil-reciprocity) | 纸笔稿与文献依据。发布时原题仍开放。 |
+| [环面互反律](https://www.goldbach.tech/problems/langlands-bridges/?lang=zh&lemma=L-langlands-bridges-v4-torus-global-weil-reciprocity) | [纸笔短证与三个 Lean 工程](torus-reciprocity/formalization/README.md)。完整题面尚未由本项目形式化。 |
 
-三篇纸笔稿均未完成 Lean 形式化或独立同行评审。交流帖仅用于分享材料，本仓库的合并记录也仅表示材料已公开。研究台的正式验收与计分由站方另行处理。
+三篇纸笔稿均未完成全文的 Lean 核验或独立同行评审。交流帖仅用于分享材料，本仓库的合并记录也仅表示材料已公开。研究台的正式验收与计分由站方另行处理。

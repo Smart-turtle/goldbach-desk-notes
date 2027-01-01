@@ -1,0 +1,4 @@
+'TorusCFT.compensator_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.schreier_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.transfer_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.transfer_section_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
