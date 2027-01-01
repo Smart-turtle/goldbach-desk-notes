@@ -1,0 +1,6 @@
+'PairCompression.constant_on_min_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCompression.pair_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCompression.one_pair_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCompression.common_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCompression.short_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCompression.many_repairs' depends on axioms: [propext, Classical.choice, Quot.sound]
