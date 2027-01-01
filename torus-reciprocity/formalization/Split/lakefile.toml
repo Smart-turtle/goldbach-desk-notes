@@ -1,0 +1,15 @@
+name = "torus_split"
+version = "0.1.0"
+defaultTargets = ["SplitVerify"]
+restoreAllArtifacts = true
+
+[[require]]
+name = "functoriality"
+git = "https://github.com/Deicyde/Langlands"
+rev = "f87adee19535a35624028a8eb037f29617cfff54"
+
+[[lean_lib]]
+name = "SplitVerify"
+roots = ["PrincipalUnits", "ValuedBox", "Geometric", "LocalKernel", "SplitParameter", "Split", "SplitVerify"]
+globs = ["PrincipalUnits", "ValuedBox", "Geometric", "LocalKernel", "SplitParameter", "Split", "SplitVerify"]
+moreLeanArgs = ["--trust=0", "--tstack=131072", "-DautoImplicit=false", "-DrelaxedAutoImplicit=false"]

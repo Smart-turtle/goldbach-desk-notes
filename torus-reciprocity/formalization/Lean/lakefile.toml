@@ -1,0 +1,23 @@
+name = "torus_reuse"
+version = "0.1.0"
+defaultTargets = ["Verify"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Verify"
+roots = ["Verify", "FiniteGroupTateCohomology", "NormBridge", "Cycle", "LocalTransfer", "PrincipalUnits", "KernelBox", "RestrictedKernel", "TransferCompat", "WeilDescent", "NormTransfer", "FrozenPoints", "Uniformizer", "FrozenFrob", "ValueRange", "ValuedBox", "Adelic", "Assembly", "FrozenReduction"]
+globs = ["Verify", "FiniteGroupTateCohomology.+", "NormBridge", "Cycle", "LocalTransfer", "PrincipalUnits", "KernelBox", "RestrictedKernel", "TransferCompat", "WeilDescent", "NormTransfer", "FrozenPoints", "Uniformizer", "FrozenFrob", "ValueRange", "ValuedBox", "Adelic", "Assembly", "FrozenReduction"]
+moreLeanArgs = ["--trust=0", "--tstack=131072"]
+
+[[lean_lib]]
+name = "LiftVerify"
+roots = ["LiftVerify", "Nyll", "FiniteLift", "NormalLift", "AllLifts", "LiftReduction"]
+globs = ["LiftVerify", "Nyll.+", "FiniteLift", "NormalLift", "AllLifts", "LiftReduction"]
+moreLeanArgs = ["--trust=0", "--tstack=131072", "-DautoImplicit=false"]

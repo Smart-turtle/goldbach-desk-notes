@@ -1,0 +1,14 @@
+name = "torus_nakayama"
+version = "0.1.0"
+defaultTargets = ["TransferVerify"]
+
+[[require]]
+name = "cft"
+git = "https://github.com/mathlib-initiative/CFT_clean"
+rev = "79ff3682002c2e8a5af3d399d23bbfef71361397"
+
+[[lean_lib]]
+name = "TransferVerify"
+roots = ["CftBridge", "WeilPairing", "Parameter", "Formula", "Evaluation", "Spanning", "Onto", "Universal", "Schreier", "H1Pairing", "H1Transfer", "ClassTransfer", "TransferVerify", "ChangeSection", "Compare", "Restriction", "FromExtension"]
+globs = ["CftBridge", "WeilPairing", "Parameter", "Formula", "Evaluation", "Spanning", "Onto", "Universal", "Schreier", "H1Pairing", "H1Transfer", "ClassTransfer", "TransferVerify", "ChangeSection", "Compare", "Restriction", "FromExtension"]
+moreLeanArgs = ["--trust=0", "--tstack=131072", "-DmaxSynthPendingDepth=3"]

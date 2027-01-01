@@ -1,0 +1,9 @@
+'TateCohomology.TopologicalGroupExtension.cohomologyClass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TateCohomology.TopologicalGroupExtension.nonempty_continuousNormalizedSection_of_finite_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TorusCFT.fromSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.fromSection_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.extensionClass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.fundamental_of_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusCFT.extension_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
